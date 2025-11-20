@@ -1,0 +1,246 @@
+/* === ЗАГАЛЬНІ СТИЛІ === */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Nunito', sans-serif;
+    height: 100vh;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+}
+
+/* === 1. СТОРІНКА ONBOARDING (index.html) === */
+
+body.page-onboarding {
+    background-color: white;
+    padding: 20px;
+}
+
+.page-onboarding .main-content {
+    flex-grow: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    max-width: 600px;
+    text-align: center;
+}
+
+.page-onboarding .image-container {
+    height: 300px;
+    width: 100%;
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+    margin-bottom: 40px;
+}
+
+.page-onboarding .image-container img {
+    max-width: 100%;
+    max-height: 100%;
+    object-fit: contain;
+}
+
+.page-onboarding .title-badge {
+    background-color: #FF5F5F;
+    color: white;
+    font-weight: 800;
+    font-size: 20px;
+    padding: 18px 60px;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(255, 95, 95, 0.4);
+    margin-bottom: 30px;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+}
+
+.page-onboarding .description {
+    color: #9CA3AF;
+    font-size: 16px;
+    line-height: 1.6;
+    max-width: 400px;
+}
+
+/* Футер навігації */
+.page-onboarding .footer-nav {
+    width: 100%;
+    max-width: 800px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-bottom: 40px;
+}
+
+.page-onboarding .nav-button.skip {
+    color: #D1D5DB;
+    font-weight: 800;
+    font-size: 14px;
+    text-decoration: none;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+.page-onboarding .nav-button.next {
+    background-color: #FF5F5F;
+    color: white;
+    font-weight: 800;
+    font-size: 14px;
+    padding: 15px 40px;
+    border-radius: 12px;
+    box-shadow: 0 8px 20px rgba(255, 95, 95, 0.4);
+    text-decoration: none;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+.page-onboarding .dots { display: flex; gap: 12px; }
+.dot { width: 12px; height: 12px; background-color: #FF5F5F; border-radius: 50%; }
+.dot-gray { width: 12px; height: 12px; background-color: #E5E7EB; border-radius: 50%; }
+
+
+/* === 2. СТОРІНКА LOGIN (login.html) === */
+
+body.page-login {
+    background-color: #FF5F5F; /* Червоний фон */
+    color: white;
+}
+
+.page-login .login-container {
+    width: 100%;
+    max-width: 400px;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* Логотип */
+.page-login .logo-area {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-bottom: 50px;
+}
+
+.page-login .heart-icon {
+    width: 80px;
+    height: 80px;
+    fill: white;
+    margin-bottom: 15px;
+}
+
+.page-login .brand-name {
+    font-size: 48px;
+    font-weight: 900;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+/* Вкладки */
+.page-login .tabs {
+    display: flex;
+    width: 100%;
+    margin-bottom: 25px;
+    gap: 15px;
+}
+
+.page-login .tab-btn {
+    flex: 1;
+    text-align: center;
+    padding: 12px;
+    border-radius: 8px;
+    font-weight: 800;
+    font-size: 13px;
+    text-transform: uppercase;
+    cursor: pointer;
+    text-decoration: none;
+}
+
+.page-login .tab-btn.inactive {
+    background-color: rgba(255, 255, 255, 0.3);
+    color: white;
+}
+
+.page-login .tab-btn.active {
+    background-color: white;
+    color: #FF5F5F;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+/* Форма */
+.page-login .login-form {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.page-login input {
+    width: 100%;
+    padding: 16px;
+    border-radius: 8px;
+    border: none;
+    text-align: center;
+    font-family: 'Nunito', sans-serif;
+    font-weight: 700;
+    font-size: 15px;
+    color: #555;
+    background-color: white;
+    outline: none;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+.page-login input::placeholder { color: #888; }
+
+.page-login .forgot-link {
+    color: white;
+    font-size: 11px;
+    font-weight: 700;
+    text-align: right;
+    text-decoration: none;
+    opacity: 0.9;
+}
+
+.page-login .submit-btn {
+    width: 100%;
+    background-color: white;
+    color: #FF5F5F;
+    font-weight: 900;
+    font-size: 16px;
+    padding: 16px;
+    border-radius: 8px;
+    border: none;
+    margin-top: 40px;
+    cursor: pointer;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+.page-login .bottom-text {
+    margin-top: 30px;
+    font-size: 11px;
+    font-weight: 700;
+    text-transform: uppercase;
+}
+.page-login .bottom-text a {
+    color: white;
+    text-decoration: underline;
+    font-weight: 900;
+}
+
+.page-login .back-link {
+    margin-top: 30px;
+    color: rgba(255,255,255,0.6);
+    font-size: 10px;
+    font-weight: 800;
+    text-decoration: none;
+    letter-spacing: 1px;
+}
